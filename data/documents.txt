@@ -1,0 +1,23 @@
+What is Python?
+Python is a high-level, interpreted programming language known for its simple and readable syntax. Created by Guido van Rossum in 1991, Python emphasizes code readability and allows programmers to express concepts in fewer lines of code compared to languages like C++ or Java. It supports multiple programming paradigms including procedural, object-oriented, and functional programming.
+
+Python Data Types
+Python has several built-in data types including integers (int), floating-point numbers (float), strings (str), booleans (bool), lists, tuples, dictionaries, and sets. Lists are ordered, mutable collections that can store items of different data types. Dictionaries are unordered collections of key-value pairs. Tuples are ordered, immutable collections similar to lists but cannot be modified after creation.
+
+Python Functions
+Functions in Python are defined using the 'def' keyword followed by the function name and parameters in parentheses. Functions can return values using the 'return' statement. Python supports default parameters, variable-length arguments (*args), and keyword arguments (**kwargs). Lambda functions provide a way to create small, anonymous functions for simple operations.
+
+Object-Oriented Programming in Python
+Python supports object-oriented programming with classes and objects. Classes are defined using the 'class' keyword and can contain attributes (variables) and methods (functions). Python supports inheritance, allowing classes to inherit properties and methods from parent classes. Encapsulation is achieved through private attributes and methods using underscore prefixes.
+
+Python Libraries and Frameworks
+Python has a rich ecosystem of libraries and frameworks. Popular libraries include NumPy for numerical computing, Pandas for data analysis, Matplotlib for data visualization, and Requests for HTTP operations. Web frameworks like Django and Flask are widely used for web development. Machine learning libraries like TensorFlow, PyTorch, and Scikit-learn make Python popular in AI and data science.
+
+Python Installation and Virtual Environments
+Python can be installed from python.org or through package managers like Anaconda. Virtual environments are isolated Python installations that allow you to manage dependencies for different projects separately. The 'venv' module creates virtual environments, and 'pip' is used to install packages. Virtual environments prevent conflicts between different project dependencies.
+
+Python File Handling
+Python provides built-in functions for file operations. The 'open()' function is used to open files in different modes like read ('r'), write ('w'), or append ('a'). Context managers using the 'with' statement ensure files are properly closed after use. Python can read and write text files, CSV files, JSON files, and binary files using appropriate libraries and methods.
+
+Python Error Handling
+Python uses try-except blocks for error handling and exception management. Common exceptions include ValueError, TypeError, FileNotFoundError, and IndexError. The 'try' block contains code that might raise an exception, 'except' blocks handle specific exceptions, 'else' runs if no exception occurs, and 'finally' always executes regardless of exceptions. Custom exceptions can be created by inheriting from the Exception class.

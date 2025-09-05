@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "mcp__sequential__sequentialthinking",
+      "mcp__Ref__ref_read_url",
+      "mcp__serena__list_dir",
+      "Bash(for file in *.md *.txt *.py *.yml *.yaml *.json src/*.py tests/*.py data/*.txt)",
+      "Bash(do if [ -f \"$file\" ])",
+      "Bash(then echo \"$file\")",
+      "Bash(fi)",
+      "Bash(done)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
